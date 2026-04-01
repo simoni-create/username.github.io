@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="About SIMON MBUGUA, a AERD STUDENT with interest in networking, web development and technology solutions.">
+  <title>About | SIMON MBUGUA</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <header>
+    <div class="container">
+      <a href="index.html" class="logo">SIMON MBUGUA</a>
+      <nav aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html" class="active">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="section">
+    <div class="container about-grid">
+      <aside class="about-panel">
+        <img src="images/me.jpeg" alt="SIMON MBUGUA" class="profile-img">
+        <h3>SIMON MBUGUA</h3>
+        <p class="role">AERD Student</p>
+        <p>I enjoy learning by building practical systems and improving digital experiences.</p>
+      </aside>
+
+      <section class="about-panel">
+        <h2>About Me</h2>
+        <p>
+          I am a AERD student at Jomo Kenyatta University of Agriculture and Technology with interest in web development,
+          networking concepts, and software systems that solve everyday challenges.
+        </p>
+        <p>
+          My goal is to keep growing my technical skills while building projects that are
+          useful, responsive and visually appealing.
+        </p>
+
+        <h3>Technical Skills</h3>
+        <ul class="skills-list">
+          <li>HTML5 semantic structure</li>
+          <li>CSS3 styling and responsive design</li>
+          <li>Computer networking basics</li>
+          <li>JavaScript fundamentals</li>
+          <li>Interface layout using Flexbox and Grid</li>
+        </ul>
+
+        <h3>Education</h3>
+        <table>
+          <thead>
+            <tr>
+              <th>Qualification</th>
+              <th>Institution</th>
+              <th>Year</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>BSc AERD</td>
+              <td>Jomo Kenyatta University of Agriculture and Technology</td>
+              <td>2024 – Present</td>
+            </tr>
+            <tr>
+              <td>KCSE</td>
+              <td>THE GREAT CHAVAKALI HIGH</td>
+              <td>2023</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; <span id="year"></span> SIMON MBUGUA — ICS 2215 Personal Portfolio</p>
+    </div>
+  </footer>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

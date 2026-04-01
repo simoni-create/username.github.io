@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of SIMON MBUGUA, a computing student interested in networking, web design and software solutions.">
+  <title>SIMON MBUGUA | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <header>
+    <div class="container">
+      <a href="index.html" class="logo">SIMON MBUGUA</a>
+      <nav aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <p class="tagline">AERD Student · ICS 2215 · Jomo Kenyatta University of Agriculture and Technology</p>
+          <h1>Hi, I'm <span class="accent">SIMON</span>.</h1>
+          <p>
+            I am a AERD student with strong interest in web development, networking,
+            responsive user interfaces, and practical digital solutions that solve real problems.
+          </p>
+          <div class="hero-btns">
+            <a href="projects.html" class="btn">View My Projects</a>
+            <a href="contact.html" class="btn btn-outline">Get In Touch</a>
+          </div>
+        </div>
+
+        <aside class="hero-card" aria-label="Quick facts">
+          <h3>Quick Profile</h3>
+          <ul>
+            <li>Programme: BSc AERD</li>
+            <li>University: Jomo Kenyatta University of Agriculture and Technology</li>
+            <li>Focus: Web design and networking</li>
+            <li>Strength: Building clean, usable interfaces</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2>What I Do</h2>
+        <p class="section-intro">
+          My portfolio highlights academic and practical work in areas such as website creation,
+          networking design, and simple software systems.
+        </p>
+
+        <div class="stats">
+          <article class="stat">
+            <strong>4</strong>
+            <span>Portfolio pages built with semantic HTML5</span>
+          </article>
+          <article class="stat">
+            <strong>3+</strong>
+            <span>Projects presented in responsive card layout</span>
+          </article>
+          <article class="stat">
+            <strong>100%</strong>
+            <span>Mobile-friendly structure with media queries</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2>Highlights</h2>
+        <div class="highlights">
+          <article class="highlight-card">
+            <h3>Responsive Design</h3>
+            <p>I create layouts that adjust well for phones, tablets and desktop screens.</p>
+          </article>
+          <article class="highlight-card">
+            <h3>Clean Structure</h3>
+            <p>I use semantic HTML elements for accessibility, clarity and easy maintenance.</p>
+          </article>
+          <article class="highlight-card">
+            <h3>Problem Solving</h3>
+            <p>I enjoy turning class concepts into simple working digital solutions.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; <span id="year"></span> SIMON MBUGUA — ICS 2215 Personal Portfolio</p>
+    </div>
+  </footer>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
